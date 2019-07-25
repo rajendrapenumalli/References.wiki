@@ -80,12 +80,14 @@
 * Historical Trend Analysis of Quality
 * Technical Dept
 * Coding Standards
+* Cyclomatic Complexity 
 * Unit Test Coverage
   * Line Coverage
   * Statement Coverage
   * Condition Coverage
 * SonarQube Analysis
   * Analysis Parameters
+
 
 
 
