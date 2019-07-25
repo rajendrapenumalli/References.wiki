@@ -1,8 +1,16 @@
 ## Jenkins Notes
-* Jenkins installation
+* Jenkins Installation (Core)
+* Jenkins Plugins
 * Jenkins LDAP Integration
 * Jenkins Role Based Authentication
 * Jenkins Master-Slave
+* Jenkins Internal Structure
+* Jenkins Jobs Types
+* Jenkins Scripting Interfaces
+* Jenkins REST API
+* Jenkins Jobs, Plugins backup Utilities (3rd party)
+  * DO's and Don't for job Config Backup
+
 ### Plugins
   * email ext
   * build pipeline
@@ -13,7 +21,8 @@
   * Declarative
   * Scripted
   * DSL
-  * Groovy in Pipeline Script
+  * Helpful Utilities
+    *  Pipeline Snippet Generator tool 
 ### SCM
   * SVN
   * GIT Hub
@@ -29,7 +38,7 @@
 ### Docker
   * Registry
 
-* Static Code Analysis
+### Static Code Analysis
 * Unit Test Coverage
   * Line Coverage
   * Statement Coverage
