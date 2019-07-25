@@ -1,4 +1,4 @@
-### Static COde Analysers
+### Static Code Analysers
 
 ### Sonarqube Plugins
 * Static Code Analysis
