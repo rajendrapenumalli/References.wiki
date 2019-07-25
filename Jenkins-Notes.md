@@ -83,6 +83,7 @@
   * Statement Coverage
   * Condition Coverage
 * SonarQube Analysis
+  * Analysis Parameters
 
 
 
