@@ -1,7 +1,7 @@
 ## Jenkins Notes
 * Jenkins Installation (Core)
 * Jenkins Plugins
-* Jenkins LDAP Integration
+
 * Jenkins Role Based Authentication
 * Jenkins Master-Slave
 * Jenkins Internal Structure
@@ -10,6 +10,9 @@
 * Jenkins REST API
 * Jenkins Jobs, Plugins backup Utilities (3rd party)
   * DO's and Don't for job Config Backup
+### Integrations
+* Jenkins LDAP Integration
+* Integration: Jenkins - Gradle - SonarQube -Jfrog
 
 ### Plugins
   * email ext
@@ -39,6 +42,11 @@
   * Registry
 
 ### Static Code Analysis
+* Managing Code Quality in Agile Process
+* Automated Code Quality Measurement
+* Historical Trend Analysis of Quality
+* Technical Dept
+* Coding Standards
 * Unit Test Coverage
   * Line Coverage
   * Statement Coverage
