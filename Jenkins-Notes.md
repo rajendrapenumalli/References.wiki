@@ -42,6 +42,8 @@
   * DSL
   * Helpful Utilities
     *  Pipeline Snippet Generator tool 
+  * Pipeline Stages
+  * Nodes (types)
 
 ### SCM
   * SVN
