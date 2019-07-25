@@ -64,7 +64,11 @@
   * Docker File
   * Docker Image
   * Docker Container
+  * Docker Compose
   * Docker Networking
+  * Docker Container Orchestration
+  * Docker API
+  * Docker Deployment Process
 
 ### Static Code Analysis
 * Managing Code Quality in Agile Process
