@@ -15,6 +15,7 @@
 #### Jenkins Interfaces
 * Jenkins REST API
 * Jenkins REST API -Via JNLP
+* Groovy Scripting
 
 * Jenkins Jobs, Plugins backup Utilities (3rd party)
   * Do's and Don't for job Config Backup
