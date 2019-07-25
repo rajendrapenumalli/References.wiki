@@ -1,7 +1,6 @@
 ## Jenkins Notes
 * Jenkins Installation (Core)
 * Jenkins Plugins
-
 * Jenkins Role Based Authentication
 * Jenkins Master-Slave
 * Jenkins Internal Structure
@@ -9,7 +8,10 @@
 * Jenkins Scripting Interfaces
 * Jenkins REST API
 * Jenkins Jobs, Plugins backup Utilities (3rd party)
-  * DO's and Don't for job Config Backup
+  * Do's and Don't for job Config Backup
+  * Best Practices
+
+
 ### Integrations
 * Jenkins LDAP Integration
 * Integration: Jenkins - Gradle - SonarQube -Jfrog
@@ -26,11 +28,14 @@
   * DSL
   * Helpful Utilities
     *  Pipeline Snippet Generator tool 
+
 ### SCM
   * SVN
   * GIT Hub
   * GIT Lab
+
 ### Artifactory
+
 ### Build Tools
   * Ant
   * Maven
@@ -38,8 +43,13 @@
 ### Notification Channels
   * Email
   * Slack
+
 ### Docker
   * Registry
+  * Docker File
+  * Docker Image
+  * Docker Container
+  * Docker Networking
 
 ### Static Code Analysis
 * Managing Code Quality in Agile Process
