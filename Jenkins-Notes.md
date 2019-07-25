@@ -9,8 +9,11 @@
   * Blue Ocean
   * matrix authentication Strategy
 ### Pipeline
+  * Pipeline Script Placement in Project
   * Declarative
   * Scripted
+  * DSL
+  * Groovy in Pipeline Script
 ### SCM
   * SVN
   * GIT Hub
