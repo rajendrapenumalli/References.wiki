@@ -5,8 +5,16 @@
 * Jenkins Master-Slave
 * Jenkins Internal Structure
 * Jenkins Jobs Types
-* Jenkins Scripting Interfaces
+
+#### Jenkins Scripting Interfaces
+  * Init Scripts
+  * Script Console
+  * System Groovy Script 
+
+#### Jenkins Interfaces
 * Jenkins REST API
+* Jenkins REST API -Via JNLP
+
 * Jenkins Jobs, Plugins backup Utilities (3rd party)
   * Do's and Don't for job Config Backup
   * Best Practices
