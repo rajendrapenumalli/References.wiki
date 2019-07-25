@@ -1,29 +1,31 @@
-### Jenkins Notes
+## Jenkins Notes
 * Jenkins installation
 * Jenkins LDAP Integration
 * Jenkins Role Based Authentication
 * Jenkins Master-Slave
-* Plugins
+### Plugins
   * email ext
   * build pipeline
   * Blue Ocean
   * matrix authentication Strategy
-* Pipeline
+### Pipeline
   * Declarative
   * Scripted
-* SCM
+### SCM
   * SVN
   * GIT Hub
   * GIT Lab
-* Artifactory
-* Build Tools
+### Artifactory
+### Build Tools
   * Ant
   * Maven
   * Gradle
-* Notification Channels
+### Notification Channels
   * Email
   * Slack
-* Docker
+### Docker
+  * Registry
+
 * Static Code Analysis
 * Unit Test Coverage
   * Line Coverage
