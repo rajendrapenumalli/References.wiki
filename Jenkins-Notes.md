@@ -9,7 +9,8 @@
 #### Jenkins Scripting Interfaces
   * Init Scripts
   * Script Console
-  * System Groovy Script 
+  * System Groovy Script
+  * Reusable Groovy Library (Loading From SCM and Using in jenkinsfile) 
 
 #### Jenkins Interfaces
 * Jenkins REST API
