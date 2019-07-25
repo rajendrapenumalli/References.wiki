@@ -17,17 +17,16 @@
 * Integration: Jenkins - Gradle - SonarQube -Jfrog
 
 ### Plugins
-  * Options to Create Pipelines:
-    * Through Blue Ocean
-    * Classic UI
-    * SCM
   * email ext
   * build pipeline
   * Blue Ocean
   * matrix authentication Strategy
 
 ### Pipeline
-  * Options to crate Pipeline can be created
+  * Options to Create Pipelines:
+    * Through Blue Ocean
+    * Classic UI
+    * _**SCM  --->>best practice to define the Pipeline in a Jenkinsfile which Jenkins will then load directly from source control.**_
   * Pipeline Script Placement in Project
   * Declarative
   * Scripted
