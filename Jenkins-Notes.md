@@ -10,7 +10,8 @@
 * Jenkins Jobs, Plugins backup Utilities (3rd party)
   * Do's and Don't for job Config Backup
   * Best Practices
-
+* Jenkins Environment Variables
+* Jenkins Restart Methods
 
 ### Integrations
 * Jenkins LDAP Integration
