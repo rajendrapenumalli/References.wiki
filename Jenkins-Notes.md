@@ -10,7 +10,8 @@
   * Init Scripts
   * Script Console
   * System Groovy Script
-  * Reusable Groovy Library (Loading From SCM and Using in jenkinsfile) 
+  * Reusable Groovy Library (Loading From SCM and Using in jenkinsfile)
+    Refer: https://jenkins.io/doc/book/pipeline/shared-libraries/ 
 
 #### Jenkins Interfaces
 * Jenkins REST API
