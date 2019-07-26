@@ -19,6 +19,7 @@
 * JMeter
 * SoupUI
 * ReadyAPI
+* cURL 
 * Sonarqube
 * Selenium
 * Static Code Analysis
