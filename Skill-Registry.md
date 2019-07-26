@@ -1,4 +1,7 @@
 * CoreJava
+* Manual Testing
+* API Testing And Automation
+* RestFul Fundamentals
 * Ant
 * Maven
 * Groovy
