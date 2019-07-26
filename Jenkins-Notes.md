@@ -96,5 +96,6 @@
 
 
 https://jenkinsci.github.io/job-dsl-plugin/#path/job-customWorkspace
+https://jenkinsci.github.io/job-dsl-plugin/#path/job-using
 
 
