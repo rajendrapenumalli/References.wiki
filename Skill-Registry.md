@@ -7,6 +7,8 @@
 * Bash Scripting
 * Jenkins
 * Junit
+* Mockito
+* Service Virtualisation
 * SVN
 * Git
 * JMeter
