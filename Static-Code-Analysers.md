@@ -1,7 +1,7 @@
 ### Static Code Analysers
 
 ### Sonarqube Plugins
-* Static Code Analysis
-* Test Coverage
-* Security Audit for Dependencies
-* Security/Vulnerability Scanning on http Ingress traffic
+* Static Code Analysis : SonarQube
+* Test Coverage: Jacoco
+* Security Audit for Dependencies :ZAP 
+* Security/Vulnerability Scanning on http Ingress traffic :  ZAP
