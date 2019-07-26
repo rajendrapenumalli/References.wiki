@@ -49,6 +49,7 @@
   * Pipeline Stages
   * Nodes (types)
 
+
 ### SCM
   * SVN
   * GIT Hub
@@ -62,6 +63,7 @@
   * Gradle
 
     *  https://guides.gradle.org/executing-gradle-builds-on-jenkins/
+    *  https://jenkins.io/doc/book/using/using-credentials/
 
 ### Notification Channels
   * Email
@@ -91,6 +93,7 @@
   * Condition Coverage
 * SonarQube Analysis
   * Analysis Parameters
+
 
 
 
