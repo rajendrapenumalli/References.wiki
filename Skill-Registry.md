@@ -19,7 +19,7 @@
 * JMeter
 * SoupUI
 * ReadyAPI
-* cURL 
+* cURL      :https://curl.haxx.se/docs/httpscripting.html
 * Sonarqube
 * Selenium
 * Static Code Analysis
