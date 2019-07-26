@@ -10,7 +10,8 @@
 * Bash Scripting
 * Jenkins
 * Junit
-* Mockito
+* Mockito : https://site.mockito.org/
+* Mocha   : https://mochajs.org/#installation
 * Service Virtualisation
 * SVN
 * Git
