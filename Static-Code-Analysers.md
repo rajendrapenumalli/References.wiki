@@ -1,5 +1,17 @@
 ### Static Code Analysers
 
+### Plugin
+
+### Rule
+
+### Profile
+
+### Quality Gate
+
+
+
+
+
 ### Sonarqube Plugins
 * Static Code Analysis : SonarQube
 * Test Coverage: Jacoco
