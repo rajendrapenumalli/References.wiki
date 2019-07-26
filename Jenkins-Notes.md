@@ -31,6 +31,7 @@
 ### Plugins
   * email ext
   * build pipeline
+  * LDAP Plugin
   * Blue Ocean
   * matrix authentication Strategy
 
