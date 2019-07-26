@@ -61,6 +61,8 @@
   * Maven
   * Gradle
 
+    *  https://guides.gradle.org/executing-gradle-builds-on-jenkins/
+
 ### Notification Channels
   * Email
   * Slack
